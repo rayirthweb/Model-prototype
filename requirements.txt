@@ -1,0 +1,7 @@
+torch==2.8.0
+transformers==5.27.1
+streamlit
+huggingface_hub
+pypdf
+python-docx
+
