@@ -21,7 +21,7 @@ div.stButton > button[kind="primary"] {background:#f97316;color:#111;border:0}
 <p>Assign EuroVoc subject labels to EU legislation written in any of 23 languages.</p></div>
 """, unsafe_allow_html=True)
 
-MODEL_REPO = os.environ.get("MODEL_REPO_ID", "rayirth/EUROVOC_MODEL_REPO")
+MODEL_REPO = os.environ.get("MODEL_REPO_ID", "RayirthRickoid27/eurovoc-mbert-classifier")
 
 
 @st.cache_resource(show_spinner="Loading the classifier (first load may take a few minutes)…")
